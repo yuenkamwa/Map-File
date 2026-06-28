@@ -1,0 +1,19 @@
+中意就攞去用喇! 
+
+<b>Map File</b> can output a text file for SADS "Custom Import Forces".<br />
+This is an open-source program. VBA project password: 123<br />
+- This program will read data from MS Access (*.accdb) file that was exported from ETABS
+- The Access file MUST contain 3 data tables: <br>
+  "Element Forces - Beams"<br>
+  "Element Forces - Columns"<br>
+  "Pier Forces"<br>
+- The output data is for SADS "Custom Import Forces" only
+
+
+<img width="1197" height="921" alt="Main-Screen" src="https://github.com/user-attachments/assets/e57081d2-bc45-4917-a8be-bf9ac9678d5a" />
+
+
+<br>
+<br>
+<img width="909" height="716" alt="SADS" src="https://github.com/user-attachments/assets/c67d51fe-e278-4320-acae-0ca55788a422" />
+
