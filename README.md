@@ -1,6 +1,6 @@
 中意就攞去用喇! 
 
-<b>Map File</b> can output a text file for SADS "Custom Import Forces".<br />
+<b>Map Wind Helper</b> can output a text file for SADS "Custom Import Forces".<br />
 This is an open-source program. VBA project password: 123<br />
 - This program will read data from MS Access (*.accdb) file that was exported from ETABS
 - The Access file MUST contain 3 data tables: <br>
