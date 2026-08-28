@@ -10,7 +10,7 @@ This is an open-source program. VBA project password: 123<br />
 - The output data is for SADS "Custom Import Forces" only
 
 
-<img width="1197" height="921" alt="Main-Screen" src="https://github.com/user-attachments/assets/e57081d2-bc45-4917-a8be-bf9ac9678d5a" />
+<img width="1450" height="1033" alt="Main-Screen" src="https://github.com/user-attachments/assets/b603e879-97b7-44c6-b87a-245a0501c697" />
 
 
 <br>
