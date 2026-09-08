@@ -2,6 +2,7 @@
 
 <b>Map Wind Helper</b> can output a text file for SADS "Custom Import Forces".<br />
 This is an open-source program. VBA project password: 123<br />
+- Your computer must have MS Access installed
 - This program will read data from MS Access (*.accdb) file that was exported from ETABS
 - The Access file MUST contain 3 data tables: <br>
   "Element Forces - Beams"<br>
